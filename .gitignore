@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+*.db
+.verification/
+lab4-source.zip
+КОММИТЫ_ДЛЯ_ТРОИХ.zip
+КАК_СДАТЬ.md
+ГАЙД_ДЛЯ_ЗАЩИТЫ.md
+КОММИТЫ_ДЛЯ_ТРОИХ/
