@@ -1,0 +1,28 @@
+/*
+ Font: 		Motiva Sans
+ URL: 		http://www.youworkforthem.com/product.php?sku=T2982
+ Foundry: 	Niramekko
+ Foundry: 	http://www.youworkforthem.com/designer/293/niramekko
+ Copyright:	Copyright  2011 by Rodrigo Saiani. All rights reserved.
+ Version: 	1.0
+ Created:	August 09, 2012
+ License: 	http://www.youworkforthem.com/font-license
+ License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			 WebFont license rules. All other parties are strictly restricted
+			 from using the WebFonts(s) listed without a purchased license.
+			 All details above must always remain unaltered and visible in your CSS.
+ */
+@font-face {
+  font-family: "Motiva Sans";
+  src: url("/assets/MotivaSans-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Motiva Sans";
+  src: url("/assets/MotivaSans-Thin.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+}
